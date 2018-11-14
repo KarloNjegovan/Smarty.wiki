@@ -1,6 +1,6 @@
-                                   SVEUČILIŠTE U ZAGREBU
-                             FAKULTET ORGANIZACIJE I INFORMATIKE
-                                         VARAŽDIN
+                                     SVEUČILIŠTE U ZAGREBU
+                               FAKULTET ORGANIZACIJE I INFORMATIKE
+                                           VARAŽDIN
 
 
 
@@ -13,7 +13,7 @@
 
 
 
-                                         SMARTY
+                                             SMARTY
 
 
 
@@ -24,4 +24,4 @@
 
 
 
-                                         Varaždin, 2018.
+                                           Varaždin, 2018.
