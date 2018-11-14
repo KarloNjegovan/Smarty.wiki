@@ -2,10 +2,10 @@
 ==> Aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
 * **Tehnička dokumnetacija** <br>
-==>*  [Projektna]()  <br>
+==> *  [Projektna]()  <br>
 
 * **Projektna dokumnetacija** <br>
-==>*  [Tehnička]()  <br>
+==> *  [Tehnička]()  <br>
 
 *  **ERA model** <br>
 ==> [ERA](https://app.quickdatabasediagrams.com/#/d/pAbqbA)
@@ -14,16 +14,16 @@
 ==> [Slučajevi korišenja](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
  
 * **IOS mockup, sitemap** <br>
-==>*  [Mockup]()  <br>
-==>*  [Sitemap]()  <br>
+==> *  [Mockup]()  <br>
+==> *  [Sitemap]()  <br>
 
 * **Android mockup, sitemap** <br>
-==>*  [Mockup]()  <br>
-==>*  [Sitemap]()  <br>
+==> *  [Mockup]()  <br>
+==> *  [Sitemap]()  <br>
 
 * **Web mockup, sitemap** <br>
-==>*  [Mockup]()  <br>
-==>*  [Sitemap]()  <br>
+==> *  [Mockup]()  <br>
+==> *  [Sitemap]()  <br>
 
 * **Trello** <br>
 ==>  [Trello](https://trello.com/b/1YfCPVHa/smarty)  <br>
