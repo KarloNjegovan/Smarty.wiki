@@ -1,7 +1,7 @@
 #    SMARTY
 ==> Aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
-* Tehnička dokumnetacija <br>
+### * Tehnička dokumnetacija <br>
 ==>  [*Projektna]()  <br>
 
 * Projektna dokumnetacija <br>
