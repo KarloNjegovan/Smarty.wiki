@@ -1,4 +1,5 @@
-SMARTY__aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
+#    SMARTY
+-aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
 * Tehnička dokumnetacija
 
@@ -16,7 +17,7 @@ SMARTY__aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stani
 
 
 * Diagram slučajeva korištenja
-* [link](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
+==>[link](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
 
 
 
