@@ -1,22 +1,22 @@
 SMARTY__aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
-** Tehnička dokumnetacija
-* * 
+* Tehnička dokumnetacija
 
-** Projektna dokumnetacija
-* *
 
-** ERA model
-* *
+* Projektna dokumnetacija
+
+
+*  ERA model
+
  
-** IOS mockup, sitemap
-* *
+* IOS mockup, sitemap
 
-** Android mockup, sitemap
-* *
 
-** Diagram slučajeva korištenja
-* *[link](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
+* Android mockup, sitemap
+
+
+* Diagram slučajeva korištenja
+* [link](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
 
 
 
