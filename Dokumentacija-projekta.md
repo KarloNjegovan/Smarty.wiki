@@ -2,21 +2,21 @@
 ==> Aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
 * Tehnička dokumnetacija <br>
-==>  [Projektna]()
+==>  [*Projektna]()  <br>
 
 * Projektna dokumnetacija <br>
-==>  [Tehnička]()
+==>  [*Tehnička]()  <br>
 
 *  ERA model <br>
 ==> [ERA](https://app.quickdatabasediagrams.com/#/d/pAbqbA)
  
 * IOS mockup, sitemap <br>
-==>  [Mockup]()
-==>  [Sitemap]()
+==>  [*Mockup]()  <br>
+==>  [*Sitemap]()  <br>
 
 * Android mockup, sitemap <br>
-==>  [Mockup]()
-==>  [Sitemap]()
+==>  [*Mockup]()  <br>
+==>  [*Sitemap]()  <br>
 
 * Diagram slučajeva korištenja <br>
 ==> [Slučajevi korišenja](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
