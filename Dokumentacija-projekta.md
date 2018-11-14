@@ -22,7 +22,7 @@
 ==>  [Sitemap](https://drive.google.com/open?id=1FeJeH7iZ662ZUrHNYGV1p5khZiWMjubp)  <br>
 
 * **Web mockup, sitemap** <br>
-==> *  [Mockup](https://invis.io/5PP33LHWA2G)  <br>
+==>   [Mockup](https://invis.io/5PP33LHWA2G)  <br>
 ==> *  [Sitemap]()  <br>
 
 * **Trello** <br>
