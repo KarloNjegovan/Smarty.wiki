@@ -4,19 +4,19 @@
 * Tehnička dokumnetacija <br>
 ==>
 
-* Projektna dokumnetacija
+* Projektna dokumnetacija <br>
 ==>
 
-*  ERA model
+*  ERA model <br>
 ==>
  
-* IOS mockup, sitemap
+* IOS mockup, sitemap <br>
 ==>
 
-* Android mockup, sitemap
+* Android mockup, sitemap <br>
 ==>[link](https://app.quickdatabasediagrams.com/#/d/pAbqbA)
 
-* Diagram slučajeva korištenja
+* Diagram slučajeva korištenja <br>
 ==>[link](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
 
 
