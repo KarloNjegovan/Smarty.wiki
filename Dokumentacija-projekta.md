@@ -2,10 +2,10 @@
 ==> Aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
 
 * **Tehnička dokumnetacija** <br>
-==> *  [Projektna]()  <br>
+==>  [Projektna](https://drive.google.com/open?id=1Ou0cS_oQ8earYwool0hy5SZHwl6_EPBe)  <br>
 
 * **Projektna dokumnetacija** <br>
-==> *  [Tehnička]()  <br>
+==>  [Tehnička](https://drive.google.com/open?id=1sETBPoK673YSJwd9SyxvPjGpTmfN_O73)  <br>
 
 *  **ERA model** <br>
 ==> [ERA](https://app.quickdatabasediagrams.com/#/d/pAbqbA)
