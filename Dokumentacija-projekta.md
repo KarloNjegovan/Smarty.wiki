@@ -26,7 +26,7 @@
 ==>  [Sitemap](https://drive.google.com/open?id=1FeJeH7iZ662ZUrHNYGV1p5khZiWMjubp)  <br>
 
 * **Trello** <br>
-==>   [Trello](https://trello.com/b/1YfCPVHa/smarty)  <br>
+==>   [Trello](https://trello.com/air1809)  <br>
 
 
 
