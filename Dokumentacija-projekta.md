@@ -32,8 +32,15 @@
 ==>  (https://github.com/marfioren/aplikacijaAir2) 
 
 * **Podaci o serveru mjerenje.info** <br>
-==>  korime: mjerenje
+==>  korime: mjerenje <br>
 ==>  lozinka: lsXvv1GzW)9X
+
+* **Trenutno korišteni servisi: ** <br>
+==> /home/mjerenje/public_html/services ,CPanel->File Menager
+
+* **Novi servise koji će se koristiti u budućnosti: ** <br>
+==> /home/mjerenje/public_html/dev_services ,CPanel->File Menager
+
 
 
 
