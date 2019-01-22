@@ -28,6 +28,12 @@
 * **Trello** <br>
 ==>   [Trello](https://trello.com/air1809)  <br>
 
+* **Android dio projekta** <br>
+==>  (https://github.com/marfioren/aplikacijaAir2) 
+
+* **Podaci o serveru mjerenje.info** <br>
+==>  korime: mjerenje
+==>  lozinka: lsXvv1GzW)9X
 
 
 
