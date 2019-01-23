@@ -31,9 +31,6 @@
 * **Android dio projekta** <br>
 ==>  (https://github.com/marfioren/aplikacijaAir2) 
 
-* **Podaci o serveru mjerenje.info** <br>
-==>  korime: mjerenje <br>
-==>  lozinka: lsXvv1GzW)9X
 
 * **Trenutno korišteni servisi: ** <br>
 ==> /home/mjerenje/public_html/services ,CPanel->File Menager
