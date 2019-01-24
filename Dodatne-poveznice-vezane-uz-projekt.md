@@ -16,7 +16,10 @@
 * **Trello** <br>
 ==>   [Trello](https://trello.com/air1809)  <br>
 
-
+* **Server** <br>
+==>   [server](mjerenje.info)  <br>
+==>   username: mjerenje  <br>
+==>   username: lsXvv1GzW)9X  <br>
 
 
 
