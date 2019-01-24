@@ -1,17 +1,5 @@
 #    SMARTY
 ==> Aplikacija za nadzor temperature i vlažnosti na udaljenim mjernim stanicama
-
-* **Projektna dokumnetacija** <br>
-==>  [Projektna](https://drive.google.com/open?id=1Ou0cS_oQ8earYwool0hy5SZHwl6_EPBe)  <br>
-
-* **Tehnička dokumnetacija** <br>
-==>  [Tehnička](https://drive.google.com/open?id=1sETBPoK673YSJwd9SyxvPjGpTmfN_O73)  <br>
-
-*  **ERA model** <br>
-==> [ERA](https://app.quickdatabasediagrams.com/#/d/pAbqbA)
-
-* **Diagram slučajeva korištenja** <br>
-==> [Slučajevi korišenja](https://drive.google.com/file/d/1CluWKD1bmvJcNwMvCNlVBHthcqdAFEv7/view?usp=sharing)
  
 * **IOS mockup, sitemap** <br>
 ==>  [Mockup](https://preview.uxpin.com/a3cf86266ccd6c241957c69ce9940b6d4676037echd)  <br>
