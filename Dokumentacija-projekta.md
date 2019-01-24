@@ -28,15 +28,6 @@
 * **Trello** <br>
 ==>   [Trello](https://trello.com/air1809)  <br>
 
-* **Android dio projekta** <br>
-==>  (https://github.com/marfioren/aplikacijaAir2) 
-
-
-* **Trenutno korišteni servisi: ** <br>
-==> /home/mjerenje/public_html/services ,CPanel->File Menager
-
-* **Novi servise koji će se koristiti u budućnosti: ** <br>
-==> /home/mjerenje/public_html/dev_services ,CPanel->File Menager
 
 
 
